@@ -1,0 +1,6 @@
+{
+  "name": "Phần mềm Quản lý Nhân sự - Ủy ban MTTQ Việt Nam tỉnh Điện Biên",
+  "description": "Hệ thống quản lý thông tin cán bộ, công chức, viên chức và người lao động thuộc Ủy ban Mặt trận Tổ quốc Việt Nam tỉnh Điện Biên",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
